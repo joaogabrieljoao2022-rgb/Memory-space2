@@ -1,0 +1,6 @@
+{
+  "name": "Space Memory",
+  "description": "Assistente pessoal com memória persistente, estúdio de imagem gratuito, desenho por código e editor visual mobile-first em português de Portugal.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
